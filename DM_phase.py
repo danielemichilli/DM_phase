@@ -58,7 +58,7 @@ def _load_psrchive(fname):
     f_channels = np.array([
         archive.get_first_Integration().get_centre_frequency(i) \
         for i in range(archive.get_nchan())])
-    t_res = archive.get_first_Integration().get_duration() \
+    t_res = archive.get_first_Integration().get_folding_period() \
         / archive.get_nbin()
 
     if archive.get_bandwidth() < 0:
